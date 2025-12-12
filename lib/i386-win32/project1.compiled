@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <Compiler Value="C:\lazarus32\fpc\3.2.2\bin\i386-win32\fpc.exe" Date="1420790967"/>
+  <Params Value=" -MObjFPC -Scghi -CX -O1 -Xs -XX -WG -l -vewnhibq &quot;-FiC:\lazarus\projects\Калькулятор билдов Requem\lib\i386-win32&quot; -FuC:\lazarus32\components\rtticontrols\lib\i386-win32\win32 -FuC:\lazarus32\components\ideintf\units\i386-win32\win32 -FuC:\lazarus32\components\lazcontrols\lib\i386-win32\win32 -FuC:\lazarus32\lcl\units\i386-win32\win32 -FuC:\lazarus32\lcl\units\i386-win32 -FuC:\lazarus32\components\freetype\lib\i386-win32 -FuC:\lazarus32\components\buildintf\units\i386-win32 -FuC:\lazarus32\components\lazutils\lib\i386-win32 -FuC:\lazarus32\packager\units\i386-win32 &quot;-FuC:\lazarus\projects\Калькулятор билдов Requem\&quot; &quot;-FUC:\lazarus\projects\Калькулятор билдов Requem\lib\i386-win32\&quot; &quot;-FEC:\lazarus\projects\Калькулятор билдов Requem\&quot; &quot;-oC:\lazarus\projects\Калькулятор билдов Requem\bcreq.exe&quot; -dLCL -dLCLwin32 project1.lpr"/>
+</CONFIG>
